@@ -9,7 +9,7 @@ export function Home() {
             <Banner>
                 <h1>Seja <br />
                     bem vindo(a)!</h1>
-            </Banner>z
+            </Banner>
             <Container>
                 <div>
 
